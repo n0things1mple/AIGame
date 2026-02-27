@@ -1,0 +1,30 @@
+# Godot 4+ specific ignores
+game/.godot/
+
+# Godot-specific ignores
+*.translation
+
+# Imported resources
+game/.import/
+
+# Export builds
+game/build/
+game/export/
+*.exe
+*.pck
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary
+*.tmp
+*.bak
+
+# Claude Code local settings
+.claude/
