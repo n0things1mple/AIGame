@@ -1,0 +1,23 @@
+class-definitions-order:
+  - tools
+  - classnames
+  - extends
+  - docstrings
+  - signals
+  - enums
+  - consts
+  - staticvars
+  - exports
+  - pubvars
+  - prvvars
+  - onreadypubvars
+  - onreadyprvvars
+  - others
+
+max-function-length: 40
+max-file-lines: 300
+
+disable:
+  - private-method-call
+  - duplicated-load
+  - function-preload-variable-name
